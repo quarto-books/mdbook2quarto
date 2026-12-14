@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Convert mdBook projects into Quarto Book projects with fence-aware Markdown rewriting."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "GPL-3.0-or-later"
+license = "Apache-2.0"
 dependencies = []
 
 [project.scripts]
